@@ -1,0 +1,50 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-aura-blush: #F6E4E3;
+  --color-aura-burgundy: #4A192F;
+  --color-aura-wine: #321020;
+  --color-aura-rose: #D8A9A8;
+  --color-aura-gold: #B98583;
+  --color-aura-ivory: #F8EDE8;
+  --color-aura-text: #38232D;
+
+  --font-display: "Cormorant Garamond", serif;
+  --font-body: "Montserrat", sans-serif;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    background: var(--color-aura-blush);
+    color: var(--color-aura-text);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+  }
+
+  ::selection {
+    background: var(--color-aura-burgundy);
+    color: #FFFFFF;
+  }
+}
